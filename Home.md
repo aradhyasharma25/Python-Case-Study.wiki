@@ -16,7 +16,7 @@ A bank operates two branches: North and Southeast. Each branch has a call center
 
 3. **Data Integration and Feature Engineering**:
    - Merged data from different tabs into a single data frame at the customer level using customer IDs.
-   - Calculated metrics for each customer, including - Number of open accounts, Number of inbound calls made, Total balance as of 1st June 2013, Average 
+   - Calculated metrics for each customer, including - Number of open accounts, Number of inbound calls made, Total balance as of dd-mm-yyyy, Average 
      time spent on calls, Number of days since the last call, Month on books (tenure with the bank) etc.
    - Compiled the calculated metrics into a single data frame and exported to a new Excel file.
 
